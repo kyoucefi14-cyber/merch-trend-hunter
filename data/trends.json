@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-11-28 13:57 UTC",
+  "collected_at": "2026-11-29 13:58 UTC",
   "items": [
     {
-      "title": "where is college gameday",
-      "traffic_label": "1000+",
-      "published": "Sat, 28 Nov 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "frosinone vs parma",
+      "title": "fulham vs bournemouth",
       "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 05:40:00 -0800",
+      "published": "Sun, 29 Nov 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "hamburg vs bayern",
-      "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 05:40:00 -0800",
+      "title": "ben stiller",
+      "traffic_label": "5000+",
+      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "savannah guthrie",
-      "traffic_label": "2000+",
-      "published": "Sat, 28 Nov 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "savannah guthrie mom",
-      "traffic_label": "1000+",
-      "published": "Sat, 28 Nov 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "al roker",
-      "traffic_label": "1000+",
-      "published": "Sat, 28 Nov 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "local election results",
-      "traffic_label": "2000+",
-      "published": "Sat, 28 Nov 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "gma deals and steals",
+      "title": "brighton vs newcastle",
       "traffic_label": "500+",
-      "published": "Sat, 28 Nov 2026 05:20:00 -0800",
+      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "wales vs japan",
+      "title": "severance",
       "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 05:20:00 -0800",
+      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "today show",
+      "title": "sassuolo - napoli",
       "traffic_label": "200+",
-      "published": "Sat, 28 Nov 2026 05:20:00 -0800",
+      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "lil wayne son football game georgia",
+      "traffic_label": "200+",
+      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "pat freiermuth",
+      "traffic_label": "2000+",
+      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "cbs news sunday morning cbs news sunday morning",
+      "traffic_label": "500+",
+      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "palace vs hull",
+      "traffic_label": "1000+",
+      "published": "Sun, 29 Nov 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "scotland vs argentina",
+      "traffic_label": "200+",
+      "published": "Sun, 29 Nov 2026 05:20:00 -0800",
       "news_url": ""
     }
   ]
