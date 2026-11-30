@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-11-29 13:58 UTC",
+  "collected_at": "2026-11-30 14:24 UTC",
   "items": [
     {
-      "title": "fulham vs bournemouth",
-      "traffic_label": "200+",
-      "published": "Sun, 29 Nov 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "ben stiller",
-      "traffic_label": "5000+",
-      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "brighton vs newcastle",
+      "title": "mexico u-17 vs argentina u-17",
       "traffic_label": "500+",
-      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
+      "published": "Mon, 30 Nov 2026 06:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "severance",
-      "traffic_label": "200+",
-      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "sassuolo - napoli",
-      "traffic_label": "200+",
-      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "lil wayne son football game georgia",
-      "traffic_label": "200+",
-      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "pat freiermuth",
+      "title": "méxico sub-17 - argentina sub-17",
       "traffic_label": "2000+",
-      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
+      "published": "Mon, 30 Nov 2026 06:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "cbs news sunday morning cbs news sunday morning",
+      "title": "justin hartley tracker cast changes",
       "traffic_label": "500+",
-      "published": "Sun, 29 Nov 2026 05:30:00 -0800",
+      "published": "Mon, 30 Nov 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "palace vs hull",
+      "title": "rsa",
+      "traffic_label": "2000+",
+      "published": "Mon, 30 Nov 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "mexico earthquake",
+      "traffic_label": "2000+",
+      "published": "Mon, 30 Nov 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "maura healey",
       "traffic_label": "1000+",
-      "published": "Sun, 29 Nov 2026 05:20:00 -0800",
+      "published": "Mon, 30 Nov 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "scotland vs argentina",
-      "traffic_label": "200+",
-      "published": "Sun, 29 Nov 2026 05:20:00 -0800",
+      "title": "donald trump iran war",
+      "traffic_label": "1000+",
+      "published": "Mon, 30 Nov 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "hunting wives netflix",
+      "traffic_label": "2000+",
+      "published": "Mon, 30 Nov 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "andrew boutros broadview six testimony",
+      "traffic_label": "500+",
+      "published": "Mon, 30 Nov 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "bowl projections 2026",
+      "traffic_label": "500+",
+      "published": "Mon, 30 Nov 2026 05:30:00 -0800",
       "news_url": ""
     }
   ]
