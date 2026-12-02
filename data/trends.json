@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-01 14:59 UTC",
+  "collected_at": "2026-12-02 15:11 UTC",
   "items": [
     {
-      "title": "randal grichuk",
-      "traffic_label": "200+",
-      "published": "Tue, 1 Dec 2026 06:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "gemma chan",
-      "traffic_label": "500+",
-      "published": "Tue, 1 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "kirby and the world beyond",
+      "title": "airplane",
       "traffic_label": "1000+",
-      "published": "Tue, 1 Dec 2026 06:10:00 -0800",
+      "published": "Wed, 2 Dec 2026 06:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "aaron civale",
-      "traffic_label": "1000+",
-      "published": "Tue, 1 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "crime",
+      "title": "arnold schwarzenegger",
       "traffic_label": "2000+",
-      "published": "Tue, 1 Dec 2026 06:00:00 -0800",
+      "published": "Wed, 2 Dec 2026 06:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "aaron rodgers coaching conversation fallout",
-      "traffic_label": "1000+",
-      "published": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "title": "bound",
+      "traffic_label": "200+",
+      "published": "Wed, 2 Dec 2026 06:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "senate majority leader vote",
+      "title": "bari weiss",
       "traffic_label": "500+",
-      "published": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "published": "Wed, 2 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "kate o'flynn",
+      "traffic_label": "200+",
+      "published": "Wed, 2 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "average monthly social security benefit",
+      "traffic_label": "500+",
+      "published": "Wed, 2 Dec 2026 06:10:00 -0800",
       "news_url": ""
     },
     {
       "title": "renaissance",
       "traffic_label": "500+",
-      "published": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "published": "Wed, 2 Dec 2026 06:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "fpl",
-      "traffic_label": "500+",
-      "published": "Tue, 1 Dec 2026 05:50:00 -0800",
+      "title": "today show",
+      "traffic_label": "200+",
+      "published": "Wed, 2 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "natalie portman",
-      "traffic_label": "2000+",
-      "published": "Tue, 1 Dec 2026 05:40:00 -0800",
+      "title": "miss rachel",
+      "traffic_label": "200+",
+      "published": "Wed, 2 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "aaron rodgers mike mccarthy steelers",
+      "traffic_label": "1000+",
+      "published": "Wed, 2 Dec 2026 05:40:00 -0800",
       "news_url": ""
     }
   ]
