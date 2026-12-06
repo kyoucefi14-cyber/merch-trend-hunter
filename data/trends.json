@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-05 13:59 UTC",
+  "collected_at": "2026-12-06 13:57 UTC",
   "items": [
     {
-      "title": "man u",
+      "title": "schalke vs dortmund",
       "traffic_label": "500+",
-      "published": "Sat, 5 Dec 2026 05:40:00 -0800",
+      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "blaise metreweli",
+      "title": "policía",
       "traffic_label": "200+",
-      "published": "Sat, 5 Dec 2026 05:40:00 -0800",
+      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "monza vs como",
-      "traffic_label": "500+",
-      "published": "Sat, 5 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "twitch",
-      "traffic_label": "1000+",
-      "published": "Sat, 5 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "ufc today",
-      "traffic_label": "2000+",
-      "published": "Sat, 5 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "fury vs joshua",
+      "title": "lazio - atalanta",
       "traffic_label": "200+",
-      "published": "Sat, 5 Dec 2026 05:30:00 -0800",
+      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "trump iran war",
-      "traffic_label": "1000+",
-      "published": "Sat, 5 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "connections today",
-      "traffic_label": "200+",
-      "published": "Sat, 5 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "kyra kennedy",
+      "title": "cbs news sunday morning cbs news sunday morning",
       "traffic_label": "100+",
-      "published": "Sat, 5 Dec 2026 05:20:00 -0800",
+      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "discord checkpoint",
+      "title": "ryan cornelius",
       "traffic_label": "100+",
-      "published": "Sat, 5 Dec 2026 05:20:00 -0800",
+      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "lazio vs atalanta",
+      "traffic_label": "200+",
+      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "is christian watson playing this week",
+      "traffic_label": "100+",
+      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "snl jensen huang skit",
+      "traffic_label": "100+",
+      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "nancy pelosi",
+      "traffic_label": "100+",
+      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "beşiktaş vs samsunspor",
+      "traffic_label": "200+",
+      "published": "Sun, 6 Dec 2026 05:20:00 -0800",
       "news_url": ""
     }
   ]
