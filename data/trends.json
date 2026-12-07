@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-06 13:57 UTC",
+  "collected_at": "2026-12-07 14:23 UTC",
   "items": [
     {
-      "title": "schalke vs dortmund",
+      "title": "net rankings",
+      "traffic_label": "200+",
+      "published": "Mon, 7 Dec 2026 06:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "emily blunt",
+      "traffic_label": "200+",
+      "published": "Mon, 7 Dec 2026 06:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "college basketball top 25",
+      "traffic_label": "2000+",
+      "published": "Mon, 7 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "renaissance",
+      "traffic_label": "200+",
+      "published": "Mon, 7 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "italy u-17 vs brazil u-17",
+      "traffic_label": "200+",
+      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "nebraska cornhuskers women's volleyball",
       "traffic_label": "500+",
-      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
+      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "policía",
+      "title": "maggie lockwood",
+      "traffic_label": "5000+",
+      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "columbus flight",
       "traffic_label": "200+",
-      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
+      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "lazio - atalanta",
-      "traffic_label": "200+",
-      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
+      "title": "cameron diaz",
+      "traffic_label": "2000+",
+      "published": "Mon, 7 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "cbs news sunday morning cbs news sunday morning",
-      "traffic_label": "100+",
-      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "ryan cornelius",
-      "traffic_label": "100+",
-      "published": "Sun, 6 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "lazio vs atalanta",
-      "traffic_label": "200+",
-      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "is christian watson playing this week",
-      "traffic_label": "100+",
-      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "snl jensen huang skit",
-      "traffic_label": "100+",
-      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "nancy pelosi",
-      "traffic_label": "100+",
-      "published": "Sun, 6 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "beşiktaş vs samsunspor",
-      "traffic_label": "200+",
-      "published": "Sun, 6 Dec 2026 05:20:00 -0800",
+      "title": "fjord",
+      "traffic_label": "500+",
+      "published": "Mon, 7 Dec 2026 05:30:00 -0800",
       "news_url": ""
     }
   ]
