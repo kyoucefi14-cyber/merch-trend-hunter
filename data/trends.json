@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-07 14:23 UTC",
+  "collected_at": "2026-12-08 14:13 UTC",
   "items": [
     {
-      "title": "net rankings",
+      "title": "the hacker news",
       "traffic_label": "200+",
-      "published": "Mon, 7 Dec 2026 06:00:00 -0800",
+      "published": "Tue, 8 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "emily blunt",
+      "title": "chicago marathon",
       "traffic_label": "200+",
-      "published": "Mon, 7 Dec 2026 06:00:00 -0800",
+      "published": "Tue, 8 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "college basketball top 25",
-      "traffic_label": "2000+",
-      "published": "Mon, 7 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "renaissance",
+      "title": "lake powell reservoir rise storms",
       "traffic_label": "200+",
-      "published": "Mon, 7 Dec 2026 05:50:00 -0800",
+      "published": "Tue, 8 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "italy u-17 vs brazil u-17",
-      "traffic_label": "200+",
-      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "nebraska cornhuskers women's volleyball",
-      "traffic_label": "500+",
-      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "maggie lockwood",
+      "title": "musician",
       "traffic_label": "5000+",
-      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
+      "published": "Tue, 8 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "columbus flight",
+      "title": "nicky hilton",
       "traffic_label": "200+",
-      "published": "Mon, 7 Dec 2026 05:40:00 -0800",
+      "published": "Tue, 8 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "cameron diaz",
-      "traffic_label": "2000+",
-      "published": "Mon, 7 Dec 2026 05:30:00 -0800",
+      "title": "broc feeney",
+      "traffic_label": "200+",
+      "published": "Tue, 8 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "fjord",
+      "title": "alan ritchson new hulu film 2026",
       "traffic_label": "500+",
-      "published": "Mon, 7 Dec 2026 05:30:00 -0800",
+      "published": "Tue, 8 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "vanessa kirby",
+      "traffic_label": "200+",
+      "published": "Tue, 8 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "stock market forecast 2027",
+      "traffic_label": "200+",
+      "published": "Tue, 8 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "alexandria ocasio-cortez",
+      "traffic_label": "5000+",
+      "published": "Tue, 8 Dec 2026 05:10:00 -0800",
       "news_url": ""
     }
   ]
