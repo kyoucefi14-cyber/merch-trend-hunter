@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-09 14:49 UTC",
+  "collected_at": "2026-12-10 14:51 UTC",
   "items": [
     {
-      "title": "omaha weather",
+      "title": "fbi director kash patel",
       "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 06:30:00 -0800",
+      "published": "Thu, 10 Dec 2026 06:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "oobah",
+      "title": "jake spavital",
       "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 06:30:00 -0800",
+      "published": "Thu, 10 Dec 2026 06:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "des bishop",
-      "traffic_label": "500+",
-      "published": "Wed, 9 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "renaissance",
-      "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "obama presidential center",
-      "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "halftime show",
+      "title": "prince harry, duke of sussex",
       "traffic_label": "1000+",
-      "published": "Wed, 9 Dec 2026 05:50:00 -0800",
+      "published": "Thu, 10 Dec 2026 06:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "colin farrell",
-      "traffic_label": "1000+",
-      "published": "Wed, 9 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "nemesiis",
-      "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "spaceballs 2",
-      "traffic_label": "200+",
-      "published": "Wed, 9 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "john cena",
+      "title": "china",
       "traffic_label": "500+",
-      "published": "Wed, 9 Dec 2026 05:40:00 -0800",
+      "published": "Thu, 10 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "julianne moore",
+      "traffic_label": "500+",
+      "published": "Thu, 10 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "lily collins",
+      "traffic_label": "1000+",
+      "published": "Thu, 10 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "hayley atwell",
+      "traffic_label": "200+",
+      "published": "Thu, 10 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "economic calendar",
+      "traffic_label": "500+",
+      "published": "Thu, 10 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "128 million powerball prize",
+      "traffic_label": "10000+",
+      "published": "Thu, 10 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "jack osbourne",
+      "traffic_label": "1000+",
+      "published": "Thu, 10 Dec 2026 05:00:00 -0800",
       "news_url": ""
     }
   ]
