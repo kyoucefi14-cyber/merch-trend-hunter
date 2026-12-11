@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-10 14:51 UTC",
+  "collected_at": "2026-12-11 14:44 UTC",
   "items": [
     {
-      "title": "fbi director kash patel",
+      "title": "winston duke",
       "traffic_label": "200+",
-      "published": "Thu, 10 Dec 2026 06:30:00 -0800",
+      "published": "Fri, 11 Dec 2026 06:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "jake spavital",
+      "title": "find my app police raid",
+      "traffic_label": "500+",
+      "published": "Fri, 11 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "al kholood vs al-hilal",
+      "traffic_label": "500+",
+      "published": "Fri, 11 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "rei sakamoto",
       "traffic_label": "200+",
-      "published": "Thu, 10 Dec 2026 06:30:00 -0800",
+      "published": "Fri, 11 Dec 2026 06:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "prince harry, duke of sussex",
-      "traffic_label": "1000+",
-      "published": "Thu, 10 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "china",
-      "traffic_label": "500+",
-      "published": "Thu, 10 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "julianne moore",
-      "traffic_label": "500+",
-      "published": "Thu, 10 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "lily collins",
-      "traffic_label": "1000+",
-      "published": "Thu, 10 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "hayley atwell",
+      "title": "wccftech",
       "traffic_label": "200+",
-      "published": "Thu, 10 Dec 2026 05:30:00 -0800",
+      "published": "Fri, 11 Dec 2026 06:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "economic calendar",
+      "title": "anya taylor-joy",
       "traffic_label": "500+",
-      "published": "Thu, 10 Dec 2026 05:20:00 -0800",
+      "published": "Fri, 11 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "128 million powerball prize",
-      "traffic_label": "10000+",
-      "published": "Thu, 10 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "jack osbourne",
+      "title": "3x3",
       "traffic_label": "1000+",
-      "published": "Thu, 10 Dec 2026 05:00:00 -0800",
+      "published": "Fri, 11 Dec 2026 06:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "brad gerstner",
+      "traffic_label": "500+",
+      "published": "Fri, 11 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "jan kumstat",
+      "traffic_label": "200+",
+      "published": "Fri, 11 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "tulsa king episode 9",
+      "traffic_label": "200+",
+      "published": "Fri, 11 Dec 2026 05:40:00 -0800",
       "news_url": ""
     }
   ]
