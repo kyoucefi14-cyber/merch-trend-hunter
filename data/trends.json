@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-11 14:44 UTC",
+  "collected_at": "2026-12-12 14:21 UTC",
   "items": [
     {
-      "title": "winston duke",
+      "title": "iowa vs tennessee",
       "traffic_label": "200+",
-      "published": "Fri, 11 Dec 2026 06:30:00 -0800",
+      "published": "Sat, 12 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "find my app police raid",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "al kholood vs al-hilal",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "rei sakamoto",
+      "title": "cagliari - venezia",
       "traffic_label": "200+",
-      "published": "Fri, 11 Dec 2026 06:20:00 -0800",
+      "published": "Sat, 12 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "wccftech",
+      "title": "liverpool vs leeds",
       "traffic_label": "200+",
-      "published": "Fri, 11 Dec 2026 06:10:00 -0800",
+      "published": "Sat, 12 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "anya taylor-joy",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "3x3",
-      "traffic_label": "1000+",
-      "published": "Fri, 11 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "brad gerstner",
-      "traffic_label": "500+",
-      "published": "Fri, 11 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "jan kumstat",
+      "title": "chelsea green",
       "traffic_label": "200+",
-      "published": "Fri, 11 Dec 2026 05:50:00 -0800",
+      "published": "Sat, 12 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "tulsa king episode 9",
+      "title": "gta 6 multiplayer rumors",
       "traffic_label": "200+",
-      "published": "Fri, 11 Dec 2026 05:40:00 -0800",
+      "published": "Sat, 12 Dec 2026 05:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "dortmund vs augsburg",
+      "traffic_label": "2000+",
+      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "tiffany stratton",
+      "traffic_label": "200+",
+      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "cagliari vs venezia",
+      "traffic_label": "200+",
+      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "super bowl",
+      "traffic_label": "200+",
+      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "drew mestemaker",
+      "traffic_label": "5000+",
+      "published": "Sat, 12 Dec 2026 05:30:00 -0800",
       "news_url": ""
     }
   ]
