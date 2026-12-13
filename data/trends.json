@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-12 14:21 UTC",
+  "collected_at": "2026-12-13 14:23 UTC",
   "items": [
     {
-      "title": "iowa vs tennessee",
+      "title": "putin goals for nato",
       "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 06:00:00 -0800",
+      "published": "Sun, 13 Dec 2026 06:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "cagliari - venezia",
+      "title": "saddam hussein",
       "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 06:00:00 -0800",
+      "published": "Sun, 13 Dec 2026 06:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "liverpool vs leeds",
+      "title": "jessica lange",
+      "traffic_label": "1000+",
+      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "groningen vs feyenoord",
       "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 05:50:00 -0800",
+      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "chelsea green",
+      "title": "people magazine",
       "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 05:50:00 -0800",
+      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "gta 6 multiplayer rumors",
+      "title": "giants vs seahawks",
+      "traffic_label": "100+",
+      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "farrah fawcett",
       "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 05:50:00 -0800",
+      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "dortmund vs augsburg",
-      "traffic_label": "2000+",
-      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "title": "nfl week 14",
+      "traffic_label": "500+",
+      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "tiffany stratton",
-      "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
+      "title": "kimbal musk",
+      "traffic_label": "100+",
+      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "cagliari vs venezia",
-      "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "super bowl",
-      "traffic_label": "200+",
-      "published": "Sat, 12 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "drew mestemaker",
-      "traffic_label": "5000+",
-      "published": "Sat, 12 Dec 2026 05:30:00 -0800",
+      "title": "browns depth chart",
+      "traffic_label": "100+",
+      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
       "news_url": ""
     }
   ]
