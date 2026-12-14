@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-13 14:23 UTC",
+  "collected_at": "2026-12-14 14:49 UTC",
   "items": [
     {
-      "title": "putin goals for nato",
-      "traffic_label": "200+",
-      "published": "Sun, 13 Dec 2026 06:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "saddam hussein",
-      "traffic_label": "200+",
-      "published": "Sun, 13 Dec 2026 06:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "jessica lange",
-      "traffic_label": "1000+",
-      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "groningen vs feyenoord",
-      "traffic_label": "200+",
-      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "people magazine",
-      "traffic_label": "200+",
-      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "giants vs seahawks",
-      "traffic_label": "100+",
-      "published": "Sun, 13 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "farrah fawcett",
-      "traffic_label": "200+",
-      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "nfl week 14",
+      "title": "sophia bush",
       "traffic_label": "500+",
-      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
+      "published": "Mon, 14 Dec 2026 06:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "kimbal musk",
-      "traffic_label": "100+",
-      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
+      "title": "jamey johnson cancelled tour dates",
+      "traffic_label": "1000+",
+      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "browns depth chart",
-      "traffic_label": "100+",
-      "published": "Sun, 13 Dec 2026 05:50:00 -0800",
+      "title": "regina king",
+      "traffic_label": "1000+",
+      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "ba stock",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "sls stock",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "philippe laffont",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 06:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "xbox gta 6 achievement bans",
+      "traffic_label": "500+",
+      "published": "Mon, 14 Dec 2026 06:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "ufc 336 fight card",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "arabella stanton",
+      "traffic_label": "200+",
+      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "politics",
+      "traffic_label": "1000+",
+      "published": "Mon, 14 Dec 2026 05:30:00 -0800",
       "news_url": ""
     }
   ]
