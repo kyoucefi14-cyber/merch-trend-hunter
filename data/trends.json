@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-14 14:49 UTC",
+  "collected_at": "2026-12-15 14:46 UTC",
   "items": [
     {
-      "title": "sophia bush",
-      "traffic_label": "500+",
-      "published": "Mon, 14 Dec 2026 06:30:00 -0800",
+      "title": "us housing market mortgage rates",
+      "traffic_label": "5000+",
+      "published": "Tue, 15 Dec 2026 06:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "jamey johnson cancelled tour dates",
+      "title": "al-hazem vs al qadsiah",
+      "traffic_label": "500+",
+      "published": "Tue, 15 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "colin farrell",
+      "traffic_label": "500+",
+      "published": "Tue, 15 Dec 2026 06:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "las vegas raiders football",
+      "traffic_label": "200+",
+      "published": "Tue, 15 Dec 2026 06:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "devin cochran",
       "traffic_label": "1000+",
-      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
+      "published": "Tue, 15 Dec 2026 06:00:00 -0800",
       "news_url": ""
     },
     {
       "title": "regina king",
-      "traffic_label": "1000+",
-      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "ba stock",
       "traffic_label": "200+",
-      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
+      "published": "Tue, 15 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "sls stock",
+      "title": "ppi data",
       "traffic_label": "200+",
-      "published": "Mon, 14 Dec 2026 06:20:00 -0800",
+      "published": "Tue, 15 Dec 2026 05:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "philippe laffont",
-      "traffic_label": "200+",
-      "published": "Mon, 14 Dec 2026 06:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "xbox gta 6 achievement bans",
+      "title": "kodansha",
       "traffic_label": "500+",
-      "published": "Mon, 14 Dec 2026 06:00:00 -0800",
+      "published": "Tue, 15 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "ufc 336 fight card",
-      "traffic_label": "200+",
-      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
+      "title": "bucky irving",
+      "traffic_label": "2000+",
+      "published": "Tue, 15 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "arabella stanton",
-      "traffic_label": "200+",
-      "published": "Mon, 14 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "politics",
-      "traffic_label": "1000+",
-      "published": "Mon, 14 Dec 2026 05:30:00 -0800",
+      "title": "arresto",
+      "traffic_label": "500+",
+      "published": "Tue, 15 Dec 2026 05:30:00 -0800",
       "news_url": ""
     }
   ]
