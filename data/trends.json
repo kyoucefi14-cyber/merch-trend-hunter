@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-15 14:46 UTC",
+  "collected_at": "2026-12-16 13:48 UTC",
   "items": [
     {
-      "title": "us housing market mortgage rates",
-      "traffic_label": "5000+",
-      "published": "Tue, 15 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "al-hazem vs al qadsiah",
-      "traffic_label": "500+",
-      "published": "Tue, 15 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "colin farrell",
-      "traffic_label": "500+",
-      "published": "Tue, 15 Dec 2026 06:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "las vegas raiders football",
+      "title": "dan crenshaw",
       "traffic_label": "200+",
-      "published": "Tue, 15 Dec 2026 06:10:00 -0800",
+      "published": "Wed, 16 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "devin cochran",
-      "traffic_label": "1000+",
-      "published": "Tue, 15 Dec 2026 06:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "regina king",
-      "traffic_label": "200+",
-      "published": "Tue, 15 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "ppi data",
-      "traffic_label": "200+",
-      "published": "Tue, 15 Dec 2026 05:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "kodansha",
+      "title": "willem dafoe",
       "traffic_label": "500+",
-      "published": "Tue, 15 Dec 2026 05:40:00 -0800",
+      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "bucky irving",
-      "traffic_label": "2000+",
-      "published": "Tue, 15 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "arresto",
+      "title": "apple iphone settlement claim",
       "traffic_label": "500+",
-      "published": "Tue, 15 Dec 2026 05:30:00 -0800",
+      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "israel iran war",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "commerce secretary howard lutnick",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "asiana airlines",
+      "traffic_label": "100+",
+      "published": "Wed, 16 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "american economic leverage over cuba",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "anthrax",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "tim brando",
+      "traffic_label": "200+",
+      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "sydney sweeney",
+      "traffic_label": "500+",
+      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
       "news_url": ""
     }
   ]
