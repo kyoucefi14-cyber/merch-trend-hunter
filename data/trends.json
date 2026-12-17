@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-16 13:48 UTC",
+  "collected_at": "2026-12-17 13:50 UTC",
   "items": [
     {
-      "title": "dan crenshaw",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "willem dafoe",
+      "title": "monica barbaro",
       "traffic_label": "500+",
-      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
+      "published": "Thu, 17 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "apple iphone settlement claim",
-      "traffic_label": "500+",
-      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "israel iran war",
+      "title": "jenny lim",
       "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
+      "published": "Thu, 17 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "commerce secretary howard lutnick",
+      "title": "disney plus",
+      "traffic_label": "10000+",
+      "published": "Thu, 17 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "acn stock",
       "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 05:20:00 -0800",
+      "published": "Thu, 17 Dec 2026 05:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "asiana airlines",
+      "title": "christmas music",
+      "traffic_label": "1000+",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "fortnite winterfest 2026",
+      "traffic_label": "200+",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "house speaker mike johnson",
       "traffic_label": "100+",
-      "published": "Wed, 16 Dec 2026 05:10:00 -0800",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "american economic leverage over cuba",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
+      "title": "mira sorvino",
+      "traffic_label": "100+",
+      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "anthrax",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "tim brando",
-      "traffic_label": "200+",
-      "published": "Wed, 16 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "sydney sweeney",
+      "title": "umaine bomb threat",
       "traffic_label": "500+",
-      "published": "Wed, 16 Dec 2026 04:40:00 -0800",
+      "published": "Thu, 17 Dec 2026 04:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "celine dion",
+      "traffic_label": "200+",
+      "published": "Thu, 17 Dec 2026 04:50:00 -0800",
       "news_url": ""
     }
   ]
