@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-17 13:50 UTC",
+  "collected_at": "2026-12-18 13:44 UTC",
   "items": [
     {
-      "title": "monica barbaro",
+      "title": "netflix",
+      "traffic_label": "2000+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "hbomax",
+      "traffic_label": "200+",
+      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "stranger things",
+      "traffic_label": "200+",
+      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "sam altman",
+      "traffic_label": "200+",
+      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "cilia flores",
+      "traffic_label": "200+",
+      "published": "Fri, 18 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "jeremiah smith reacts teammate exit",
       "traffic_label": "500+",
-      "published": "Thu, 17 Dec 2026 05:30:00 -0800",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "jenny lim",
+      "title": "wisconsin measles amish outbreak",
       "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 05:30:00 -0800",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "disney plus",
-      "traffic_label": "10000+",
-      "published": "Thu, 17 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "acn stock",
-      "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 05:10:00 -0800",
+      "title": "bryson dechambeau",
+      "traffic_label": "100+",
+      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
       "news_url": ""
     },
     {
       "title": "christmas music",
       "traffic_label": "1000+",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
       "news_url": ""
     },
     {
-      "title": "fortnite winterfest 2026",
-      "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "house speaker mike johnson",
-      "traffic_label": "100+",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "mira sorvino",
-      "traffic_label": "100+",
-      "published": "Thu, 17 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "umaine bomb threat",
+      "title": "rory mcilroy",
       "traffic_label": "500+",
-      "published": "Thu, 17 Dec 2026 04:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "celine dion",
-      "traffic_label": "200+",
-      "published": "Thu, 17 Dec 2026 04:50:00 -0800",
+      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
       "news_url": ""
     }
   ]
