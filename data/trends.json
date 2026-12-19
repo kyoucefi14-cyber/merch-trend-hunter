@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-18 13:44 UTC",
+  "collected_at": "2026-12-19 13:33 UTC",
   "items": [
     {
-      "title": "netflix",
-      "traffic_label": "2000+",
-      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "hbomax",
+      "title": "millwall vs charlton",
       "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 05:30:00 -0800",
+      "published": "Sat, 19 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "stranger things",
-      "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "sam altman",
-      "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "cilia flores",
-      "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "jeremiah smith reacts teammate exit",
-      "traffic_label": "500+",
-      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "wisconsin measles amish outbreak",
-      "traffic_label": "200+",
-      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "bryson dechambeau",
+      "title": "adebayo",
       "traffic_label": "100+",
-      "published": "Fri, 18 Dec 2026 05:00:00 -0800",
+      "published": "Sat, 19 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "christmas music",
-      "traffic_label": "1000+",
-      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "title": "alex fitzpatrick liv golf offer",
+      "traffic_label": "100+",
+      "published": "Sat, 19 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "rory mcilroy",
-      "traffic_label": "500+",
-      "published": "Fri, 18 Dec 2026 04:50:00 -0800",
+      "title": "caoimhin kelleher",
+      "traffic_label": "200+",
+      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "new york mets",
+      "traffic_label": "200+",
+      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "glassboro shooting",
+      "traffic_label": "100+",
+      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "will there be a season 5 of tulsa king?",
+      "traffic_label": "200+",
+      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "texas tech red raiders softball",
+      "traffic_label": "100+",
+      "published": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "christina haack",
+      "traffic_label": "100+",
+      "published": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "frente frío",
+      "traffic_label": "100+",
+      "published": "Sat, 19 Dec 2026 05:00:00 -0800",
       "news_url": ""
     }
   ]
