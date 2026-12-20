@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-19 13:33 UTC",
+  "collected_at": "2026-12-20 13:45 UTC",
   "items": [
     {
-      "title": "millwall vs charlton",
+      "title": "epstein files transparency act",
+      "traffic_label": "500+",
+      "published": "Sun, 20 Dec 2026 05:30:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "heather kovich",
       "traffic_label": "200+",
-      "published": "Sat, 19 Dec 2026 05:20:00 -0800",
+      "published": "Sun, 20 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "adebayo",
-      "traffic_label": "100+",
-      "published": "Sat, 19 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "alex fitzpatrick liv golf offer",
-      "traffic_label": "100+",
-      "published": "Sat, 19 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "caoimhin kelleher",
+      "title": "nottingham forest - everton",
       "traffic_label": "200+",
-      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "published": "Sun, 20 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "new york mets",
+      "title": "rayo vallecano",
       "traffic_label": "200+",
-      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "glassboro shooting",
-      "traffic_label": "100+",
-      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "title": "sugar cookie recipe",
+      "traffic_label": "500+",
+      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "will there be a season 5 of tulsa king?",
+      "title": "chris hubbard",
       "traffic_label": "200+",
-      "published": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "texas tech red raiders softball",
+      "title": "wordle hint today mashable",
       "traffic_label": "100+",
-      "published": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "published": "Sun, 20 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "christina haack",
-      "traffic_label": "100+",
-      "published": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "title": "sunderland vs palace",
+      "traffic_label": "1000+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "frente frío",
-      "traffic_label": "100+",
-      "published": "Sat, 19 Dec 2026 05:00:00 -0800",
+      "title": "brighton vs ipswich town",
+      "traffic_label": "500+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "nottm forest vs everton",
+      "traffic_label": "500+",
+      "published": "Sun, 20 Dec 2026 05:10:00 -0800",
       "news_url": ""
     }
   ]
