@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-21 13:53 UTC",
+  "collected_at": "2026-12-22 13:53 UTC",
   "items": [
     {
-      "title": "catherine, princess of wales",
-      "traffic_label": "10000+",
-      "published": "Mon, 21 Dec 2026 05:30:00 -0800",
+      "title": "dacre montgomery",
+      "traffic_label": "200+",
+      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "openai wedding",
+      "title": "tadej pogačar",
+      "traffic_label": "200+",
+      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "widows bay",
+      "traffic_label": "200+",
+      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "nintendo direct",
+      "traffic_label": "200+",
+      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "sl vs ind",
       "traffic_label": "5000+",
-      "published": "Mon, 21 Dec 2026 05:20:00 -0800",
+      "published": "Tue, 22 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "iranian armed forces",
+      "title": "mpox",
       "traffic_label": "200+",
-      "published": "Mon, 21 Dec 2026 05:20:00 -0800",
+      "published": "Tue, 22 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "dave filoni ahsoka season 2",
+      "title": "nvidia one year stock projection",
       "traffic_label": "200+",
-      "published": "Mon, 21 Dec 2026 05:20:00 -0800",
+      "published": "Tue, 22 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "harry potter (tv series)",
-      "traffic_label": "2000+",
-      "published": "Mon, 21 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "csg outage",
-      "traffic_label": "200+",
-      "published": "Mon, 21 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "heather kovich",
-      "traffic_label": "500+",
-      "published": "Mon, 21 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "royal caribbean",
-      "traffic_label": "500+",
-      "published": "Mon, 21 Dec 2026 05:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "meta stock price",
+      "title": "jab",
       "traffic_label": "100+",
-      "published": "Mon, 21 Dec 2026 05:00:00 -0800",
+      "published": "Tue, 22 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "us embassy eu immigration survey",
-      "traffic_label": "200+",
-      "published": "Mon, 21 Dec 2026 04:50:00 -0800",
+      "title": "child",
+      "traffic_label": "100+",
+      "published": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "nancy mace",
+      "traffic_label": "500+",
+      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
       "news_url": ""
     }
   ]
