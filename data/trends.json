@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-22 13:53 UTC",
+  "collected_at": "2026-12-23 13:51 UTC",
   "items": [
     {
-      "title": "dacre montgomery",
+      "title": "pce report",
+      "traffic_label": "2000+",
+      "published": "Wed, 23 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "2027 prime-time tv lineup changes",
+      "traffic_label": "2000+",
+      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "furious",
       "traffic_label": "200+",
-      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
+      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "tadej pogačar",
+      "title": "monique worrell",
       "traffic_label": "200+",
-      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
+      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "widows bay",
+      "title": "mystery virus",
       "traffic_label": "200+",
-      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
+      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "nintendo direct",
-      "traffic_label": "200+",
-      "published": "Tue, 22 Dec 2026 05:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "sl vs ind",
-      "traffic_label": "5000+",
-      "published": "Tue, 22 Dec 2026 05:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "mpox",
-      "traffic_label": "200+",
-      "published": "Tue, 22 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "nvidia one year stock projection",
-      "traffic_label": "200+",
-      "published": "Tue, 22 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "jab",
+      "title": "is the stock market open on christmas eve",
       "traffic_label": "100+",
-      "published": "Tue, 22 Dec 2026 05:20:00 -0800",
+      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "child",
+      "title": "detroit weather",
       "traffic_label": "100+",
-      "published": "Tue, 22 Dec 2026 05:10:00 -0800",
+      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "nancy mace",
-      "traffic_label": "500+",
-      "published": "Tue, 22 Dec 2026 05:00:00 -0800",
+      "title": "elly de la cruz",
+      "traffic_label": "100+",
+      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "ashleigh banfield",
+      "traffic_label": "1000+",
+      "published": "Wed, 23 Dec 2026 05:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "tennis court",
+      "traffic_label": "200+",
+      "published": "Wed, 23 Dec 2026 05:00:00 -0800",
       "news_url": ""
     }
   ]
