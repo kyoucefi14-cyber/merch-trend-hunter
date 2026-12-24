@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-23 13:51 UTC",
+  "collected_at": "2026-12-24 13:51 UTC",
   "items": [
     {
-      "title": "pce report",
-      "traffic_label": "2000+",
-      "published": "Wed, 23 Dec 2026 05:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "2027 prime-time tv lineup changes",
-      "traffic_label": "2000+",
-      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "furious",
+      "title": "karolyn grimes",
       "traffic_label": "200+",
-      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
+      "published": "Thu, 24 Dec 2026 05:30:00 -0800",
       "news_url": ""
     },
     {
-      "title": "monique worrell",
-      "traffic_label": "200+",
-      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
+      "title": "cuban military",
+      "traffic_label": "500+",
+      "published": "Thu, 24 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "mystery virus",
-      "traffic_label": "200+",
-      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "is the stock market open on christmas eve",
-      "traffic_label": "100+",
-      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "detroit weather",
-      "traffic_label": "100+",
-      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "elly de la cruz",
-      "traffic_label": "100+",
-      "published": "Wed, 23 Dec 2026 05:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "ashleigh banfield",
+      "title": "india national cricket team vs sri lanka national cricket team match scorecard",
       "traffic_label": "1000+",
-      "published": "Wed, 23 Dec 2026 05:00:00 -0800",
+      "published": "Thu, 24 Dec 2026 05:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "tennis court",
+      "title": "rand paul festivus report",
       "traffic_label": "200+",
-      "published": "Wed, 23 Dec 2026 05:00:00 -0800",
+      "published": "Thu, 24 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "angie lassman",
+      "traffic_label": "200+",
+      "published": "Thu, 24 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "kim putin military cooperation slowdown",
+      "traffic_label": "100+",
+      "published": "Thu, 24 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "fantasy football rankings",
+      "traffic_label": "100+",
+      "published": "Thu, 24 Dec 2026 05:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "jenny marrs",
+      "traffic_label": "100+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "local news",
+      "traffic_label": "200+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "nfl football schedule",
+      "traffic_label": "200+",
+      "published": "Thu, 24 Dec 2026 05:10:00 -0800",
       "news_url": ""
     }
   ]
