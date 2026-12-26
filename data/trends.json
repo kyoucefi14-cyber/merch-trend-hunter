@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-25 19:12 UTC",
+  "collected_at": "2026-12-26 17:55 UTC",
   "items": [
     {
-      "title": "spurs score",
-      "traffic_label": "500+",
-      "published": "Fri, 25 Dec 2026 10:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "wemby injury",
-      "traffic_label": "200+",
-      "published": "Fri, 25 Dec 2026 10:50:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "josh jacobs",
-      "traffic_label": "10000+",
-      "published": "Fri, 25 Dec 2026 10:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "coinbase exploit 80 million",
-      "traffic_label": "200+",
-      "published": "Fri, 25 Dec 2026 10:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "when is the super bowl 2027",
-      "traffic_label": "200+",
-      "published": "Fri, 25 Dec 2026 10:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "heat vs celtics",
-      "traffic_label": "10000+",
-      "published": "Fri, 25 Dec 2026 10:30:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "xavier mckinney",
+      "title": "anthony davis",
       "traffic_label": "1000+",
-      "published": "Fri, 25 Dec 2026 10:30:00 -0800",
+      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "ben johnson",
+      "title": "jason statham",
       "traffic_label": "1000+",
-      "published": "Fri, 25 Dec 2026 10:30:00 -0800",
+      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "plymouth nh flooding today",
-      "traffic_label": "10000+",
-      "published": "Fri, 25 Dec 2026 10:30:00 -0800",
+      "title": "chase brown injury update",
+      "traffic_label": "200+",
+      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
       "news_url": ""
     },
     {
-      "title": "montez sweat",
+      "title": "chip kelly",
+      "traffic_label": "1000+",
+      "published": "Sat, 26 Dec 2026 09:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "virginia tech football",
       "traffic_label": "500+",
-      "published": "Fri, 25 Dec 2026 10:30:00 -0800",
+      "published": "Sat, 26 Dec 2026 09:20:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "trail blazers vs wizards",
+      "traffic_label": "20000+",
+      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "taylor sheridan tulsa king season 5",
+      "traffic_label": "1000+",
+      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "grupo bronco",
+      "traffic_label": "500+",
+      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "the debut movie",
+      "traffic_label": "1000+",
+      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "frank seravalli",
+      "traffic_label": "200+",
+      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
       "news_url": ""
     }
   ]
