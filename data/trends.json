@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-26 17:55 UTC",
+  "collected_at": "2026-12-27 18:21 UTC",
   "items": [
     {
-      "title": "anthony davis",
-      "traffic_label": "1000+",
-      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
+      "title": "patriots game today",
+      "traffic_label": "2000+",
+      "published": "Sun, 27 Dec 2026 10:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "jason statham",
-      "traffic_label": "1000+",
-      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "chase brown injury update",
-      "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 09:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "chip kelly",
-      "traffic_label": "1000+",
-      "published": "Sat, 26 Dec 2026 09:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "virginia tech football",
+      "title": "drew allar",
       "traffic_label": "500+",
-      "published": "Sat, 26 Dec 2026 09:20:00 -0800",
+      "published": "Sun, 27 Dec 2026 10:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "trail blazers vs wizards",
-      "traffic_label": "20000+",
-      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
+      "title": "david bailey",
+      "traffic_label": "2000+",
+      "published": "Sun, 27 Dec 2026 10:00:00 -0800",
       "news_url": ""
     },
     {
-      "title": "taylor sheridan tulsa king season 5",
-      "traffic_label": "1000+",
-      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "grupo bronco",
-      "traffic_label": "500+",
-      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "the debut movie",
-      "traffic_label": "1000+",
-      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "frank seravalli",
+      "title": "calais campbell",
       "traffic_label": "200+",
-      "published": "Sat, 26 Dec 2026 09:00:00 -0800",
+      "published": "Sun, 27 Dec 2026 10:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "jaycee horn",
+      "traffic_label": "200+",
+      "published": "Sun, 27 Dec 2026 10:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "steelers game today",
+      "traffic_label": "2000+",
+      "published": "Sun, 27 Dec 2026 09:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "premier league table",
+      "traffic_label": "2000+",
+      "published": "Sun, 27 Dec 2026 09:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "zay flowers",
+      "traffic_label": "500+",
+      "published": "Sun, 27 Dec 2026 09:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "aaron glenn",
+      "traffic_label": "200+",
+      "published": "Sun, 27 Dec 2026 09:50:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "ollie gordon",
+      "traffic_label": "200+",
+      "published": "Sun, 27 Dec 2026 09:50:00 -0800",
       "news_url": ""
     }
   ]
