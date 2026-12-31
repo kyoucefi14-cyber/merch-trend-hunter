@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-30 23:42 UTC",
+  "collected_at": "2026-12-31 20:24 UTC",
   "items": [
     {
-      "title": "judge allows trump golf vote",
+      "title": "tennessee vs texas a&m",
       "traffic_label": "500+",
-      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "flooding death valley",
-      "traffic_label": "500+",
-      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "penn state football coach",
-      "traffic_label": "2000+",
-      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "fiesta bowl 2027",
+      "title": "brandon miller",
       "traffic_label": "200+",
-      "published": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "pelicans vs pistons",
-      "traffic_label": "10000+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "title": "dennis schroder",
+      "traffic_label": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "sabres vs panthers",
+      "title": "john daly",
+      "traffic_label": "200+",
+      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "nuggets vs timberwolves",
+      "traffic_label": "5000+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "jake renfro",
+      "traffic_label": "200+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "joe keery",
+      "traffic_label": "200+",
+      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "sza",
+      "traffic_label": "200+",
+      "published": "Thu, 31 Dec 2026 11:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "john connolly fbi",
+      "traffic_label": "200+",
+      "published": "Thu, 31 Dec 2026 11:40:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "stock market futures",
       "traffic_label": "1000+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "william shatner",
-      "traffic_label": "1000+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "st john's vs providence",
-      "traffic_label": "500+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "college football playoffs schedule",
-      "traffic_label": "2000+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "meet the fockers 2026",
-      "traffic_label": "500+",
-      "published": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "published": "Thu, 31 Dec 2026 11:30:00 -0800",
       "news_url": ""
     }
   ]
