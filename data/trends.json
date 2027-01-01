@@ -2,66 +2,66 @@
   "status": "ok",
   "market": "US",
   "source": "https://trends.google.com/trending/rss?geo=US",
-  "collected_at": "2026-12-31 20:24 UTC",
+  "collected_at": "2027-01-01 20:40 UTC",
   "items": [
     {
-      "title": "tennessee vs texas a&m",
+      "title": "dick vitale",
       "traffic_label": "500+",
-      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "published": "Fri, 1 Jan 2027 12:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "brandon miller",
+      "title": "dean butler",
       "traffic_label": "200+",
-      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "published": "Fri, 1 Jan 2027 12:20:00 -0800",
       "news_url": ""
     },
     {
-      "title": "dennis schroder",
-      "traffic_label": "200+",
-      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
+      "title": "flyers vs sharks",
+      "traffic_label": "2000+",
+      "published": "Fri, 1 Jan 2027 12:10:00 -0800",
       "news_url": ""
     },
     {
-      "title": "john daly",
-      "traffic_label": "200+",
-      "published": "Thu, 31 Dec 2026 12:10:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "nuggets vs timberwolves",
-      "traffic_label": "5000+",
-      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "jake renfro",
-      "traffic_label": "200+",
-      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "joe keery",
-      "traffic_label": "200+",
-      "published": "Thu, 31 Dec 2026 12:00:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "sza",
-      "traffic_label": "200+",
-      "published": "Thu, 31 Dec 2026 11:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "john connolly fbi",
-      "traffic_label": "200+",
-      "published": "Thu, 31 Dec 2026 11:40:00 -0800",
-      "news_url": ""
-    },
-    {
-      "title": "stock market futures",
+      "title": "devils vs ducks",
       "traffic_label": "1000+",
-      "published": "Thu, 31 Dec 2026 11:30:00 -0800",
+      "published": "Fri, 1 Jan 2027 12:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "kyngstonn viliamu-asa",
+      "traffic_label": "200+",
+      "published": "Fri, 1 Jan 2027 12:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "siena basketball",
+      "traffic_label": "200+",
+      "published": "Fri, 1 Jan 2027 12:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "the debut movie",
+      "traffic_label": "500+",
+      "published": "Fri, 1 Jan 2027 12:10:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "amanda serrano",
+      "traffic_label": "500+",
+      "published": "Fri, 1 Jan 2027 12:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "ryan gosling russell crowe movie",
+      "traffic_label": "200+",
+      "published": "Fri, 1 Jan 2027 12:00:00 -0800",
+      "news_url": ""
+    },
+    {
+      "title": "two seasons 100% rotten tomatoes",
+      "traffic_label": "500+",
+      "published": "Fri, 1 Jan 2027 11:50:00 -0800",
       "news_url": ""
     }
   ]
